@@ -1,19 +1,26 @@
 import type { Metadata } from "next";
-import { Inter, Source_Serif_4 } from "next/font/google";
+import { Geist } from "next/font/google";
+import localFont from "next/font/local";
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
-const serif = Source_Serif_4({
-  subsets: ["latin"],
-  variable: "--font-source-serif",
+/** The newsroom's typefaces: Miller Banner for headlines, Geist for text. */
+const serif = localFont({
+  src: [
+    { path: "../fonts/miller-banner/miller-banner-light.otf", weight: "300", style: "normal" },
+    { path: "../fonts/miller-banner/miller-banner-regular.otf", weight: "400", style: "normal" },
+    { path: "../fonts/miller-banner/miller-banner-semi-bold.otf", weight: "600", style: "normal" },
+    { path: "../fonts/miller-banner/miller-banner-bold.otf", weight: "700", style: "normal" },
+  ],
+  variable: "--font-miller",
   display: "swap",
 });
 
-const sans = Inter({
+const sans = Geist({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-geist",
   display: "swap",
 });
 

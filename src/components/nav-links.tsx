@@ -11,7 +11,7 @@ const NavLinks = ({ items }: { items: readonly Item[] }) => {
 
   return (
     <nav aria-label="Primary" className="-mx-6 px-6 overflow-x-auto">
-      <ul className="flex gap-7 whitespace-nowrap text-sm font-medium">
+      <ul className="flex gap-5 sm:gap-7 whitespace-nowrap text-sm font-medium">
         {items.map((item) => {
           const active =
             item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);

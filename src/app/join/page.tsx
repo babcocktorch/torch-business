@@ -76,7 +76,7 @@ const JoinPage = () => (
       </div>
     </section>
 
-    <section className="grid gap-10 lg:grid-cols-[1fr_2fr]">
+    <section className="grid gap-10 lg:grid-cols-[1fr_2fr] items-start">
       <SectionHeading>What you get</SectionHeading>
       <ul className="flex flex-col gap-4 lg:pt-9">
         {WHAT_YOU_GET.map((item) => (
